@@ -1,4 +1,4 @@
-# <div align="center">Hi 👋, I'm **Sai (Donthula Srinivas)**</div>
+# <div align="center">Hi 👋, I'm **DONTHULA SAICHARAN**</div>
 
 <div align="center">
 
