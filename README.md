@@ -296,37 +296,6 @@ I actively practice:
 - Certification Name — Organization
 
 ---
-## 🌱 Currently Learning
-
-🔹 Machine Learning
-
-🔹 Deep Learning
-
-🔹 PyTorch
-
-🔹 Transformers
-
-🔹 RAG
-
-🔹 LangChain
-
-🔹 LangGraph
-
-🔹 AI Agents
-
-🔹 Docker
-
-🔹 AWS
-
-🔹 Kubernetes
-
-🔹 MLOps
-
-🔹 System Design
-
-🔹 DSA & LeetCode
-
----
 
 ## 🤝 Connect With Me
 
