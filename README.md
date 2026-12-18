@@ -255,27 +255,9 @@ I actively practice:
 - PostgreSQL
 - MongoDB
 
-### SQL Concepts
 
-- SELECT
-- WHERE
-- ORDER BY
-- GROUP BY
-- HAVING
-- JOINs
-- Subqueries
-- EXISTS
-- NOT EXISTS
-- Aggregate Functions
-- Window Functions
-
----
 
 ## 🏆 Achievements
-
-🥇 9.8 CGPA in 10th
-
-🥈 98.8% in Intermediate
 
 🎓 9.3 CGPA in Engineering
 
@@ -288,12 +270,6 @@ I actively practice:
 ---
 
 ## 📜 Certifications
-
-*(Updating Soon)*
-
-- Certification Name — Organization
-- Certification Name — Organization
-- Certification Name — Organization
 
 ---
 
